@@ -31,9 +31,11 @@ Stock GNOME uses 3-finger horizontal swipes for workspaces and has no live 3-fin
 
 ## Install on Fedora 45
 
-1. Make the installer executable (if needed) and run it from this repository folder:
+1. Clone the repository and run the installer:
 
 ```bash
+git clone https://github.com/abay-em/smooth-window-swipe.git
+cd smooth-window-swipe
 chmod +x install.sh
 ./install.sh
 ```
