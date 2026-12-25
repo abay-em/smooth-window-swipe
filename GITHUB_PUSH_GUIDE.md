@@ -18,9 +18,9 @@ Pushing code is always **3 steps** (like packing and mailing a box):
 
 ## 2. One-Time Setup: Creating the GitHub Repo & First Push
 
-Because `https://github.com/Abaymelethil/smooth-window-swipe` must exist on GitHub before you can push to it:
+Because `https://github.com/abay-em/smooth-window-swipe` must exist on GitHub before you can push to it:
 
-1. Open [https://github.com/new](https://github.com/new) in your browser (signed in as **Abaymelethil**).
+1. Open [https://github.com/new](https://github.com/new) in your browser (signed in as **abay-em**).
 2. Set **Repository name** to: `smooth-window-swipe`
 3. Choose **Public** or **Private**.
 4. **Important:** Leave **Add a README file**, **Add .gitignore**, and **Choose a license** empty/unchecked (we already have those files locally; leaving them unchecked avoids conflicts).
@@ -83,7 +83,7 @@ On your Fedora machine:
 
 - **First time:**
   ```bash
-  git clone https://github.com/Abaymelethil/smooth-window-swipe.git
+  git clone https://github.com/abay-em/smooth-window-swipe.git
   cd smooth-window-swipe
   chmod +x install.sh
   ./install.sh
